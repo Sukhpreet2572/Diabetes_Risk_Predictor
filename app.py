@@ -4,14 +4,12 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-# Set page configurations
 st.set_page_config(
     page_title="Diabetes Risk Predictor",
     page_icon="🏥",
     layout="wide"
 )
 
-# Backend URL config
 API_URL = "http://127.0.0.1:8001"
 
 # Sidebar Navigation
@@ -24,10 +22,6 @@ st.sidebar.markdown("---")
 st.sidebar.markdown("**Deployed Architecture:**")
 st.sidebar.info("🌲 **Random Forest Classifier**\n- 100 Estimators\n- Stratified 80/20 Split\n- Leakage-Free Pipeline")
 
-
-# ==========================================
-# PAGE 1: RISK PREDICTOR
-# ==========================================
 if page == "Risk Predictor":
     st.title("🏥 Diabetes Health Risk Predictor")
     st.markdown("""
@@ -111,9 +105,7 @@ if page == "Risk Predictor":
         
     st.markdown("---")
     
-    # ----------------------------
-    # Clinical Validation Engine
-    # ----------------------------
+  
     validation_warnings = []
     
     # Check clinical rules
